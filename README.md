@@ -26,7 +26,7 @@
 - WordNet.
 - Word Similarity.
 **File:**python_nltk.ipynb
-##الأدوات المستخدمة
+## الأدوات المستخدمة
 - Python
 - Jupyter Notebook
 - re Module
