@@ -1,8 +1,9 @@
 # Python Regular Expressions 
 ## نبذة عن المستودع
- مستودع لتوثيق عملي للتمارين والتطبيقات العملية في معالجة اللغة الطبيعية عن طريق مكتبة مدمجة داخل Python وهي re 
-## الموضوعات الموجودة:
-1.** دوال مكتبة re 
+يحتوي هذا المستودع على تطبيقات وتمارين عملية في معالجة اللغة الطبيعية باستخدام Python، ويهدف إلى توثيق رحلتي التعليمية والتطبيقية في مجال NLP.
+## المحتوى
+### مكتبة re(Regular Expression) 
+1.**دوال مكتبة re** 
 - re.search()
 - re.findall()
 - re.sub()
@@ -14,16 +15,23 @@
   - تنظيف النص العربي: التشكيل، التطويل، التكرار
   - توحيد الحروف (Normalization)
   - استخراج المعلومات: رقم الجوال، الإيميل، الهاشتاق، التواريخ، الروابط
-
-## الأدوات المستخدمة
+**File:**Lab02_Regex_Arabic.ipynb 
+### مكتبة NLTK(Natural Language Toolkit)
+التعرف على أدوات مكتبة NLTK واستخدامها في تحليل النصوص ومعالجتها.
+**الموضوعات والتطبيقات**
+- Tokenization.
+- Stop Words.
+- Stemming , Lemmatization
+- Corpora.
+- WordNet.
+- Word Similarity.
+**File:**python_nltk.ipynb
+##الأدوات المستخدمة
 - Python
 - Jupyter Notebook
 - re Module
-
-## Files
-- Lab02_Regex_Arabic.ipynb : Practical exercises and examples.
-
+- NLTK
 
 ## الهدف
-تنطيف النصوص العربية باستخدام الانماط التعبيرية ودوال المكتبة 
+بناء أساس عملي في معالجة اللغة الطبيعية من خلال دراسة المفاهيم وتطبيقها باستخدام Python.
 
