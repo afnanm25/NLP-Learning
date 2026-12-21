@@ -15,7 +15,9 @@
   - تنظيف النص العربي: التشكيل، التطويل، التكرار
   - توحيد الحروف (Normalization)
   - استخراج المعلومات: رقم الجوال، الإيميل، الهاشتاق، التواريخ، الروابط
-**File:** Lab02_Regex_Arabic.ipynb 
+
+ **File:**
+ Lab02_Regex_Arabic.ipynb 
 ### مكتبة NLTK(Natural Language Toolkit)
 التعرف على أدوات مكتبة NLTK واستخدامها في تحليل النصوص ومعالجتها.
 **الموضوعات والتطبيقات**
@@ -25,7 +27,9 @@
 - Corpora.
 - WordNet.
 - Word Similarity.
-**File:** python_nltk.ipynb
+
+**File:**
+   python_nltk.ipynb
 ## الأدوات المستخدمة
 - Python
 - Jupyter Notebook
